@@ -11,9 +11,7 @@
 [![SQLite WAL](https://img.shields.io/badge/SQLite-WAL-003B57?logo=sqlite)](https://www.sqlite.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-<!-- CI badge: add after the workflow has genuinely run and passed:
-     [![CI](https://github.com/roventis/demo-ecommerce-store/actions/workflows/ci.yml/badge.svg)](https://github.com/roventis/demo-ecommerce-store/actions/workflows/ci.yml)
-     Do not display a passing badge before CI actually passes. -->
+[![CI](https://github.com/roventis/demo-ecommerce-store/actions/workflows/ci.yml/badge.svg)](https://github.com/roventis/demo-ecommerce-store/actions/workflows/ci.yml)
 
 DEMO is a complete, full-stack B2C e-commerce platform built specifically for
 the Indian market: an editorial, luxury-styled React 19 / Tailwind CSS v4
