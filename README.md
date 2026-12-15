@@ -357,3 +357,10 @@ Built by [Roventis Technologies](https://roventis.dpdns.org) — web, mobile, an
 
 For help or questions about this demo, see [SUPPORT.md](SUPPORT.md) or email roventistechnologies@gmail.com. Security issues should be reported as described in [SECURITY.md](SECURITY.md).
 
+
+
+## Related Projects
+
+- [ROVENTIS RETAIL](https://github.com/roventis/roventis-retail) — offline-first desktop POS and retail management
+- [Roventis Technologies website](https://github.com/roventis/roventis-technologies) — official company site
+- [Misty Valley Resort](https://github.com/roventis/misty-valley-resort) — resort and events website
