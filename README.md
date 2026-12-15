@@ -352,3 +352,8 @@ MIT — see [`LICENSE`](LICENSE). Copyright (c) 2026 Roventis Technologies.
 
 Built by [Roventis Technologies](https://roventis.dpdns.org) — web, mobile, and custom software for modern businesses, based in Mandya, Karnataka, India.
 
+
+## Support
+
+For help or questions about this demo, see [SUPPORT.md](SUPPORT.md) or email roventistechnologies@gmail.com. Security issues should be reported as described in [SECURITY.md](SECURITY.md).
+
